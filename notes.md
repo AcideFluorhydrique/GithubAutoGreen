@@ -57,7 +57,6 @@
 - seed note 65
 - seed note 66
 - seed note 68
-- seed note 69
 - seed note 70
 - seed note 71
 - seed note 72
